@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "role": "Backend Developer Intern",
+    "phase": "Started as Capstone Project \u2192 converted to full internship",
+    "organisation": "Rapipay Fintech Pvt Ltd",
+    "startDate": "Jul 2025",
+    "endDate": "Jul 2026",
+    "location": "Noida, India",
+    "experiences": [
+      "Engineered 6 Java-based microservices supporting analytics dashboards and reporting tools used across 5 internal business teams.",
+      "Constructed 18 REST APIs for schema metadata retrieval and query execution across 45+ tables in MongoDB and PostgreSQL clusters.",
+      "Deployed AWS S3-based document workflows handling 400+ uploads/month with checksum validation, RBAC enforcement, and versioning.",
+      "Executed rollout automation for feature flags and Closed User Group segmentation across 3 production environments, improving deployment safety.",
+      "Delivered wallet card activation reporting interfaces, eliminating manual exports and reducing review turnaround time by 30%.",
+      "Architected Kafka-based streaming pipelines with Redis caching, reducing average API latency by 22% during peak load conditions.",
+      "Resolved 25+ production issues, optimized slow SQL queries, and applied fixes via Git-based CI/CD pipelines to improve system stability."
+    ],
+    "imageSrc": "company/rapipay.png"
+  }
+]

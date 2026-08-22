@@ -1,0 +1,32 @@
+[
+  {
+    "key": 1,
+    "title": "Database Query Management System",
+    "imageSrc": "/assets/projects/db-query-system.svg",
+    "description": "Designed metadata discovery modules and cross-database execution logic spanning 2 datastore engines and 30+ relational objects. Integrated guardrails that blocked malformed queries, reducing analytics debugging cycles by 40%.",
+    "organisation": "Rapipay Fintech",
+    "demo": "",
+    "source": "https://github.com/PariAg06",
+    "confidential": true
+  },
+  {
+    "key": 2,
+    "title": "S3 File Management System",
+    "imageSrc": "/assets/projects/s3-file-system.svg",
+    "description": "Created storage workflows supporting 15+ buckets, file inspection, and controlled upload/update operations in regulated environments, with request tracing and authentication hooks for audit readiness.",
+    "organisation": "Rapipay Fintech",
+    "demo": "",
+    "source": "https://github.com/PariAg06",
+    "confidential": true
+  },
+  {
+    "key": 3,
+    "title": "Disease Prediction System",
+    "imageSrc": "/assets/projects/disease-prediction.svg",
+    "description": "Designed reactive backend services in Kotlin to analyze patient reports and suggest remedies, with scalable APIs for real-time prediction and Redis-backed in-memory caching to reduce service restarts.",
+    "organisation": "Final Year Project",
+    "demo": "",
+    "source": "https://github.com/PariAg06",
+    "confidential": false
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "num": "6", "label": "Java microservices shipped" },
+  { "num": "18", "label": "REST APIs built" },
+  { "num": "45+", "label": "DB tables integrated" },
+  { "num": "22%", "label": "API latency reduced" },
+  { "num": "30%", "label": "Review turnaround cut" },
+  { "num": "400+", "label": "S3 uploads / month" }
+]

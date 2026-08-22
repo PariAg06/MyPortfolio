@@ -1,0 +1,38 @@
+[
+  {
+    "category": "Languages",
+    "items": [
+      { "title": "Java", "imageSrc": "skills/java.svg" },
+      { "title": "Kotlin", "imageSrc": "skills/kotlin.svg" },
+      { "title": "C++", "imageSrc": "skills/cpp.svg" },
+      { "title": "SQL", "imageSrc": "skills/SQL.jpg" }
+    ]
+  },
+  {
+    "category": "Backend & APIs",
+    "items": [
+      { "title": "Spring Boot", "imageSrc": "skills/springboot.svg" },
+      { "title": "REST APIs", "imageSrc": "skills/restapi.svg" },
+      { "title": "Microservices", "imageSrc": "skills/microservices.svg" },
+      { "title": "Apache Kafka", "imageSrc": "skills/kafka.svg" },
+      { "title": "Redis", "imageSrc": "skills/redis.svg" }
+    ]
+  },
+  {
+    "category": "Databases & Cloud",
+    "items": [
+      { "title": "MongoDB", "imageSrc": "skills/mongodb.png" },
+      { "title": "PostgreSQL", "imageSrc": "skills/postgresql.svg" },
+      { "title": "AWS S3", "imageSrc": "skills/aws-s3.svg" }
+    ]
+  },
+  {
+    "category": "Frontend & Tools",
+    "items": [
+      { "title": "JavaScript", "imageSrc": "skills/javascript.png" },
+      { "title": "HTML", "imageSrc": "skills/html.png" },
+      { "title": "CSS", "imageSrc": "skills/css.png" },
+      { "title": "Git", "imageSrc": "skills/git.svg" }
+    ]
+  }
+]
