@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "degree": "Bachelor of Technology – Computer Science Engineering (AI)",
+    "institution": "KIET Group of Institutions, AKTU",
+    "location": "Ghaziabad, Uttar Pradesh",
+    "year": "2022 – 2026",
+    "score": "84.3%"
+  },
+  {
+    "id": 2,
+    "degree": "Class XII",
+    "institution": "MD International School",
+    "location": "Bijnor, Uttar Pradesh",
+    "year": "2022",
+    "score": "93%"
+  },
+  {
+    "id": 3,
+    "degree": "Class X",
+    "institution": "MD International School",
+    "location": "Bijnor, Uttar Pradesh",
+    "year": "2020",
+    "score": "91.83%"
+  }
+]

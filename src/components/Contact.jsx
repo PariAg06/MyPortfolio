@@ -16,9 +16,17 @@ const Contact = () => {
           reach out for opportunities, collaborations, or just to talk
           systems.
         </p>
+        <div>
         <a href="mailto:agarwalpari185@gmail.com" className="contact-email">
           agarwalpari185@gmail.com
         </a>
+        </div>
+        <div>
+         <a href="tel:+916397053178" className="contact-email contact-phone">
+    +91 63970 53178
+     </a>
+    </div>
+ 
         <div
           className="contact-icon"
           data-aos="fade-up"

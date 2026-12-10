@@ -1,8 +1,27 @@
+
 [
-  { "num": "6", "label": "Java microservices shipped" },
-  { "num": "18", "label": "REST APIs built" },
-  { "num": "45+", "label": "DB tables integrated" },
-  { "num": "22%", "label": "API latency reduced" },
-  { "num": "30%", "label": "Review turnaround cut" },
-  { "num": "400+", "label": "S3 uploads / month" }
+  {
+    "num": "1",
+    "label": "Year Internship Experience"
+  },
+  {
+    "num": "4",
+    "label": "Months Full-Time Experience"
+  },
+  {
+    "num": "45+",
+    "label": "Database Tables Handled"
+  },
+  {
+    "num": "22%",
+    "label": "API Latency Reduced"
+  },
+  {
+    "num": "30%",
+    "label": "Faster Reporting Turnaround"
+  },
+  {
+    "num": "10+",
+    "label": "Production Issues Resolved"
+  }
 ]
