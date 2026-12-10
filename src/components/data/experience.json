@@ -1,21 +1,55 @@
+
 [
   {
     "id": 1,
-    "role": "Backend Developer Intern",
-    "phase": "Started as Capstone Project \u2192 converted to full internship",
-    "organisation": "Rapipay Fintech Pvt Ltd",
+    "role": "Product Engineering Intern(Full-Time)",
+    "phase": "Full-Time",
+    "startDate": "Jul 2026",
+    "endDate": "Oct 2026",
+    "organisation": "Rapipay Fintech Pvt. Ltd.",
+    "location": "Noida, India",
+    "imageSrc": "rapipay.png",
+    "experiences": [
+      "Automated technical support reporting workflows involving data extraction, document generation, file uploads, and email distribution.",
+      "Developed REST APIs to extract data, generate Excel reports, upload files to AWS S3, and create secure pre-signed URLs.",
+      "Integrated automated email delivery and scheduled workflows using cron jobs for predefined report generation and distribution.",
+      "Built reusable backend reporting processes to reduce manual operational effort and improve reporting consistency."
+    ],
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "AWS S3",
+      "SQL",
+      "Cron Jobs",
+      "Backend Automation"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Capstone Project Trainee",
+    "phase": "Internship",
     "startDate": "Jul 2025",
     "endDate": "Jul 2026",
+    "organisation": "Rapipay Fintech Pvt. Ltd.",
     "location": "Noida, India",
+    "imageSrc": "rapipay.png",
     "experiences": [
-      "Engineered 6 Java-based microservices supporting analytics dashboards and reporting tools used across 5 internal business teams.",
-      "Constructed 18 REST APIs for schema metadata retrieval and query execution across 45+ tables in MongoDB and PostgreSQL clusters.",
-      "Deployed AWS S3-based document workflows handling 400+ uploads/month with checksum validation, RBAC enforcement, and versioning.",
-      "Executed rollout automation for feature flags and Closed User Group segmentation across 3 production environments, improving deployment safety.",
-      "Delivered wallet card activation reporting interfaces, eliminating manual exports and reducing review turnaround time by 30%.",
-      "Architected Kafka-based streaming pipelines with Redis caching, reducing average API latency by 22% during peak load conditions.",
-      "Resolved 25+ production issues, optimized slow SQL queries, and applied fixes via Git-based CI/CD pipelines to improve system stability."
+      "Designed REST APIs for metadata discovery and query execution across 45+ tables in MongoDB and PostgreSQL.",
+      "Automated feature flag and CUG (Closed User Group) rollouts across 3 production environments.",
+      "Automated wallet card activation reporting, reducing review turnaround time by 30%.",
+      "Implemented Redis caching, reducing API latency by 22%.",
+      "Resolved 10+ production issues and optimized SQL queries to improve backend reliability."
     ],
-    "imageSrc": "company/rapipay.png"
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "MongoDB",
+      "PostgreSQL",
+      "Redis",
+      "REST APIs",
+      "SQL",
+      "Production Support"
+    ]
   }
 ]

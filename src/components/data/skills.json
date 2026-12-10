@@ -1,38 +1,51 @@
+
 [
   {
-    "category": "Languages",
+    "category": "Programming Languages",
     "items": [
-      { "title": "Java", "imageSrc": "skills/java.svg" },
-      { "title": "Kotlin", "imageSrc": "skills/kotlin.svg" },
-      { "title": "C++", "imageSrc": "skills/cpp.svg" },
-      { "title": "SQL", "imageSrc": "skills/SQL.jpg" }
+      { "title": "Java", "imageSrc": "java.png" },
+      { "title": "C++", "imageSrc": "cpp.png" },
+      { "title": "SQL", "imageSrc": "sql.png" }
     ]
   },
   {
-    "category": "Backend & APIs",
+    "category": "Backend Development",
     "items": [
-      { "title": "Spring Boot", "imageSrc": "skills/springboot.svg" },
-      { "title": "REST APIs", "imageSrc": "skills/restapi.svg" },
-      { "title": "Microservices", "imageSrc": "skills/microservices.svg" },
-      { "title": "Apache Kafka", "imageSrc": "skills/kafka.svg" },
-      { "title": "Redis", "imageSrc": "skills/redis.svg" }
+      { "title": "Spring Boot", "imageSrc": "spring.png" },
+      { "title": "Spring MVC", "imageSrc": "spring.png" },
+      { "title": "REST APIs", "imageSrc": "api.png" },
+      { "title": "Spring Security", "imageSrc": "spring-security.png" },
+      { "title": "JWT", "imageSrc": "jwt.png" },
+      { "title": "Hibernate / JPA", "imageSrc": "hibernate.png" }
     ]
   },
   {
-    "category": "Databases & Cloud",
+    "category": "Databases",
     "items": [
-      { "title": "MongoDB", "imageSrc": "skills/mongodb.png" },
-      { "title": "PostgreSQL", "imageSrc": "skills/postgresql.svg" },
-      { "title": "AWS S3", "imageSrc": "skills/aws-s3.svg" }
+      { "title": "PostgreSQL", "imageSrc": "postgresql.png" },
+      { "title": "MongoDB", "imageSrc": "mongodb.png" },
+      { "title": "Redis", "imageSrc": "redis.png" }
     ]
   },
   {
-    "category": "Frontend & Tools",
+    "category": "Tools & Technologies",
     "items": [
-      { "title": "JavaScript", "imageSrc": "skills/javascript.png" },
-      { "title": "HTML", "imageSrc": "skills/html.png" },
-      { "title": "CSS", "imageSrc": "skills/css.png" },
-      { "title": "Git", "imageSrc": "skills/git.svg" }
+      { "title": "Git", "imageSrc": "git.png" },
+      { "title": "GitHub", "imageSrc": "github.png" },
+      { "title": "Swagger", "imageSrc": "swagger.png" },
+      { "title": "Postman", "imageSrc": "postman.png" },
+      { "title": "IntelliJ IDEA", "imageSrc": "intellij.png" },
+      { "title": "VS Code", "imageSrc": "vscode.png" }
+    ]
+  },
+  {
+    "category": "Core Computer Science",
+    "items": [
+      { "title": "Data Structures & Algorithms", "imageSrc": "dsa.png" },
+      { "title": "OOP", "imageSrc": "java.png" },
+      { "title": "DBMS", "imageSrc": "database.png" },
+      { "title": "Operating Systems", "imageSrc": "os.png" },
+      { "title": "Multithreading", "imageSrc": "java.png" }
     ]
   }
 ]
