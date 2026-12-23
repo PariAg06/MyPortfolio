@@ -1,10 +1,9 @@
-
 import React from "react";
 import skillGroups from "./data/skills.json";
 
 const Skills = () => {
   return (
-    <div className="skills" id="skills">
+    <section className="skills" id="skills">
       <div className="section-head">
         <span className="path">GET /skills</span>
         <h2>Technical Skills</h2>
@@ -21,21 +20,22 @@ const Skills = () => {
           <div className="group-label">{group.category}</div>
 
           <div className="items">
-            {group.items.map((data) => (
-              <div className="item" key={data.title}>
-                {data.imageSrc && (
+            {group.items.map((skill) => (
+              <div className="item" key={skill.title}>
+                {skill.imageSrc && (
                   <img
-                    src={`/assets/${data.imageSrc}`}
-                    alt={data.title}
+                    src={`/assets/${skill.imageSrc}`}
+                    alt={`${skill.title} logo`}
+                    loading="lazy"
                   />
                 )}
-                <h3>{data.title}</h3>
+                <h3>{skill.title}</h3>
               </div>
             ))}
           </div>
         </div>
       ))}
-    </div>
+    </section>
   );
 };
 
